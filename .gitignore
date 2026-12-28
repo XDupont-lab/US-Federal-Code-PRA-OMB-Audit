@@ -1,0 +1,8 @@
+data/raw/
+data/oira_raw/
+data/oira_hist_cache/
+intermediate/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

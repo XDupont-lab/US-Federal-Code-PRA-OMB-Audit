@@ -1,0 +1,288 @@
+{
+  "ecfr_snapshot_date": "2026-12-22",
+  "reginfo_inventory_active_unique": 8623,
+  "reginfo_inventory_empty_status_only_unique": 5,
+  "reginfo_expiration_report_unique": 27,
+  "reginfo_pending_unique": 1038,
+  "reginfo_concluded_unique": 293,
+  "reginfo_valid_agency_prefixes": 231,
+  "ecfr_sections_with_omb_mentions": 2767,
+  "ecfr_omb_table_sections_parsed": 85,
+  "total_omb_mentions": 10030,
+  "mention_counts_by_source_kind": [
+    [
+      "table_cell",
+      7030
+    ],
+    [
+      "prose",
+      3000
+    ]
+  ],
+  "mention_counts_by_status": [
+    [
+      "active_unexpired",
+      6934
+    ],
+    [
+      "not_in_current_inventory",
+      3042
+    ],
+    [
+      "pending_only_not_active",
+      39
+    ],
+    [
+      "in_expiration_report_only",
+      14
+    ],
+    [
+      "recently_concluded_nonapproved",
+      1
+    ]
+  ],
+  "unique_omb_counts_by_status": [
+    [
+      "active_unexpired",
+      1769
+    ],
+    [
+      "not_in_current_inventory",
+      1174
+    ],
+    [
+      "pending_only_not_active",
+      15
+    ],
+    [
+      "in_expiration_report_only",
+      5
+    ],
+    [
+      "recently_concluded_nonapproved",
+      1
+    ]
+  ],
+  "not_in_inventory_by_source_kind": [
+    [
+      "table_cell",
+      2121
+    ],
+    [
+      "prose",
+      921
+    ]
+  ],
+  "not_in_inventory_by_citation_role": [
+    [
+      "display_table_row",
+      2121
+    ],
+    [
+      "substantive_prose",
+      921
+    ]
+  ],
+  "key_tables_breakdown": {
+    "7 CFR 246.28": {
+      "active_unexpired": 11,
+      "not_in_current_inventory": 5
+    },
+    "7 CFR 271.8": {
+      "active_unexpired": 33,
+      "not_in_current_inventory": 61
+    },
+    "26 CFR 602.101": {
+      "active_unexpired": 1054,
+      "not_in_current_inventory": 1286
+    },
+    "40 CFR 9.1": {
+      "active_unexpired": 1233,
+      "not_in_current_inventory": 384
+    }
+  },
+  "top_not_in_inventory_ombs": [
+    [
+      "2040-0033",
+      42
+    ],
+    [
+      "2040-0027",
+      33
+    ],
+    [
+      "1545-0099",
+      31
+    ],
+    [
+      "1545-0152",
+      31
+    ],
+    [
+      "1545-0139",
+      28
+    ],
+    [
+      "1545-0052",
+      25
+    ],
+    [
+      "1545-0710",
+      22
+    ],
+    [
+      "2040-0170",
+      22
+    ],
+    [
+      "1545-0087",
+      21
+    ],
+    [
+      "1545-0790",
+      21
+    ],
+    [
+      "1845-0019",
+      19
+    ],
+    [
+      "2040-0180",
+      19
+    ],
+    [
+      "1545-0257",
+      18
+    ],
+    [
+      "1545-0089",
+      17
+    ],
+    [
+      "2040-0009",
+      17
+    ],
+    [
+      "0581-0126",
+      16
+    ],
+    [
+      "1545-0010",
+      16
+    ],
+    [
+      "1545-0067",
+      16
+    ],
+    [
+      "1545-0162",
+      16
+    ],
+    [
+      "0579-0051",
+      15
+    ],
+    [
+      "0579-0093",
+      15
+    ],
+    [
+      "0584-0010",
+      15
+    ],
+    [
+      "0915-0047",
+      15
+    ],
+    [
+      "1545-0028",
+      15
+    ],
+    [
+      "1625-0002",
+      15
+    ],
+    [
+      "1545-0155",
+      14
+    ],
+    [
+      "2060-0275",
+      14
+    ],
+    [
+      "0581-0093",
+      13
+    ],
+    [
+      "1545-0177",
+      13
+    ],
+    [
+      "2040-0118",
+      13
+    ]
+  ],
+  "top_not_in_inventory_cfr_titles": [
+    [
+      26,
+      1293
+    ],
+    [
+      40,
+      431
+    ],
+    [
+      7,
+      220
+    ],
+    [
+      9,
+      125
+    ],
+    [
+      34,
+      116
+    ],
+    [
+      24,
+      83
+    ],
+    [
+      38,
+      75
+    ],
+    [
+      29,
+      74
+    ],
+    [
+      48,
+      60
+    ],
+    [
+      14,
+      57
+    ],
+    [
+      42,
+      50
+    ],
+    [
+      49,
+      49
+    ],
+    [
+      46,
+      45
+    ],
+    [
+      30,
+      42
+    ],
+    [
+      33,
+      39
+    ]
+  ]
+}

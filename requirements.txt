@@ -1,0 +1,3 @@
+# Pure Python standard library only (zero third-party runtime dependencies).
+# Reuses scripts/audit_common.py and intermediate/ecfr_index.sqlite from
+# US-Federal-Code-CrossRef-Audit v1.0.0.

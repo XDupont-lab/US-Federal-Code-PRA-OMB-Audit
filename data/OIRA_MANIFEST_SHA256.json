@@ -1,0 +1,39 @@
+{
+  "license": "U.S. Federal Government Work (public domain under 17 U.S.C. 105)",
+  "file_count": 4,
+  "total_bytes": 108549614,
+  "files": [
+    {
+      "local_name": "pra_inventory.xml",
+      "original_filename": "CurrentInventoryReport.xml",
+      "rundate": "27 DEC 2026",
+      "url": "https://www.reginfo.gov/public/do/PRAXML?type=inventory",
+      "bytes": 105332795,
+      "sha256": "9b9b6e1dfa83e23e0aae64e4fcd8c602a0a012c7683e39ead55cc65573eaa191"
+    },
+    {
+      "local_name": "pra_expiration.xml",
+      "original_filename": "PRAExpirationReport.xml",
+      "rundate": "02 DEC 2026",
+      "url": "https://www.reginfo.gov/public/do/PRAXML?type=expiration",
+      "bytes": 42241,
+      "sha256": "632eb5132827a4b9dcfdf2963361e14d7100785d6e1e28346a86ecdd074b5f27"
+    },
+    {
+      "local_name": "pra_pending.xml",
+      "original_filename": "PaperworkPending.xml",
+      "rundate": "27 DEC 2026",
+      "url": "https://www.reginfo.gov/public/do/PRAXML?type=pending",
+      "bytes": 2128031,
+      "sha256": "0961297d794bbd93f23a165fdee15eff53689d375172f4564e984b150f484ef2"
+    },
+    {
+      "local_name": "pra_concluded.xml",
+      "original_filename": "PaperworkReviewsConcluded.xml",
+      "rundate": "27 DEC 2026",
+      "url": "https://www.reginfo.gov/public/do/PRAXML?type=concluded",
+      "bytes": 1046547,
+      "sha256": "d4e5798f6607672a210b813be2c26b1effbbea23681a214771f1d46c3d5c2f3f"
+    }
+  ]
+}

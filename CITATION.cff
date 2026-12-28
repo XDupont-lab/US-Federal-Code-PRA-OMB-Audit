@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or analytical outputs, please cite this package as below."
+title: "US-Federal-Code-PRA-OMB-Audit: Deterministic Paperwork Reduction Act OMB Control Number Audit"
+type: software
+authors:
+  - family-names: "Dupont"
+    given-names: "Xander"
+    orcid: "https://orcid.org/0009-0007-6708-5642"
+date-released: "2026-12-28"
+version: "1.0.0"
+license: "MIT"
+keywords:
+  - ecfr
+  - paperwork-reduction-act
+  - omb-control-number
+  - oira
+  - reginfo
+  - administrative-law
+  - reproducibility
+abstract: "A deterministic, PYTHONHASHSEED-invariant audit matching 10,030 OMB control-number mentions across 2,767 active eCFR sections (including cell-aware XML parsing of 26 CFR 602.101 and 40 CFR 9.1) against four official OIRA/RegInfo PRA XML reports, separating display-table rows from substantive prose, joining PaperworkPending.xml, and automating successor-candidate matching."

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "release": "1.0.0",
+  "files": [
+    {
+      "file": "b5_omb_active_expired.csv",
+      "bytes": 120,
+      "sha256": "ee4e5d6033f679cb7f1820abe33c161f5f1305ee19238f9ec9ad6ede2bbe1ec8"
+    },
+    {
+      "file": "b5_omb_concluded_nonapproved.csv",
+      "bytes": 257,
+      "sha256": "db5694bcadf67b87269eec29794d9c26d8cb8fb1197f5e080e87967b2949203e"
+    },
+    {
+      "file": "b5_omb_empty_status_only.csv",
+      "bytes": 120,
+      "sha256": "574e0dee7435d759bd18f112dbef84573e15d3c1297a790af735eef36c37c9d4"
+    },
+    {
+      "file": "b5_omb_in_expiration_report.csv",
+      "bytes": 3476,
+      "sha256": "926494882c82a0d0dc1f82a289ddcbec6813317e75283fac2b1bd3f9c8d019ef"
+    },
+    {
+      "file": "b5_omb_not_in_current_inventory.csv",
+      "bytes": 512115,
+      "sha256": "74c6a975d1641f81fba168ca968825ffc702c96bca1ce463f2e14111cf976306"
+    },
+    {
+      "file": "b5_summary.json",
+      "bytes": 3934,
+      "sha256": "00966ddb0f2b0c01d9476b1e82189ed21c4f7eca6bbe1e644f19dd8f8d74c17f"
+    },
+    {
+      "file": "b5_verified_oira_history.csv",
+      "bytes": 14836,
+      "sha256": "e1f9aeaeb8725f76181fd349b6ffd94954cfc074f72a8112943e879f626ead4f"
+    }
+  ]
+}
