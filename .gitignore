@@ -1,6 +1,7 @@
 data/raw/
 data/oira_raw/
 data/oira_hist_cache/
+data/oira_icr_cache/
 intermediate/
 __pycache__/
 *.pyc
