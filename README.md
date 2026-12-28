@@ -1,8 +1,10 @@
 # US-Federal-Code-PRA-OMB-Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25703374.svg)](https://doi.org/10.5281/zenodo.25703374)
+
 > Deterministic, `PYTHONHASHSEED`-invariant Paperwork Reduction Act (`44 U.S.C. § 3512`) audit matching OMB control numbers cited across all 49 active eCFR titles (`227,294` sections, current through `2026-12-22`) against four official OIRA/RegInfo bulk PRA XML reports (`RUNDATE 27 DEC 2026`).
 
-*Release status:* Local `v1.0.0` package (not yet published on GitHub or Zenodo). Reuses `scripts/audit_common.py` and `intermediate/ecfr_index.sqlite` from `US-Federal-Code-CrossRef-Audit` `v1.0.0` (`10.5281/zenodo.25702980`) and the SHA-256-verified raw eCFR XML snapshots from `US-Federal-Code-CFR-Authority-Audit` `v1.0.0` (`10.5281/zenodo.25701965`).
+*Release status:* `v1.0.0` published on GitHub and archived on Zenodo ([`10.5281/zenodo.25703374`](https://doi.org/10.5281/zenodo.25703374); concept DOI `10.5281/zenodo.25703373`). Reuses `scripts/audit_common.py` and `intermediate/ecfr_index.sqlite` from `US-Federal-Code-CrossRef-Audit` `v1.0.0` (`10.5281/zenodo.25702980`) and the SHA-256-verified raw eCFR XML snapshots from `US-Federal-Code-CFR-Authority-Audit` `v1.0.0` (`10.5281/zenodo.25701965`).
 
 ## Key Improvements in `v1.0.0`
 
